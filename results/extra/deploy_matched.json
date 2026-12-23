@@ -1,0 +1,40 @@
+{
+ "hybrid-weights-tflite": {
+  "size_kb": 231.328125,
+  "single_record_us": 94.23890000107349,
+  "agreement_with_keras": 0.9953905102129008,
+  "f1_macro_subset": 0.8720306022527676,
+  "keras_f1_macro_subset": 0.8724281321102442
+ },
+ "cnn_only-weights-tflite": {
+  "size_kb": 217.921875,
+  "single_record_us": 35.5502999991586,
+  "agreement_with_keras": 0.9944398029443116,
+  "f1_macro_subset": 0.880440690645694,
+  "keras_f1_macro_subset": 0.8790998829229973
+ },
+ "hybrid-none-tflite": {
+  "size_kb": 231.328125,
+  "single_record_us": 106.34209999989253,
+  "agreement_with_keras": 0.9954193195240701,
+  "f1_macro_subset": 0.8643565549401044,
+  "keras_f1_macro_subset": 0.8673973601619848
+ },
+ "MLP": {
+  "single_record_us": 277.4940000017523,
+  "size_kb_saved_file": 187.44921875
+ },
+ "XGBoost": {
+  "single_record_us": 3715.553499987436,
+  "size_kb_saved_file": 14534.189453125
+ },
+ "Logistic regression": {
+  "single_record_us": 132.0550000127696,
+  "size_kb_saved_file": 4.1904296875
+ },
+ "Random forest": {
+  "f1_macro_full_test": 0.8731413768012734,
+  "accuracy": 0.9918720441685015,
+  "single_record_us": 13936.824000011256
+ }
+}

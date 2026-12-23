@@ -1,0 +1,20 @@
+{
+ "model": "cnn_lstm-weights",
+ "task": 19,
+ "accuracy": 0.990385,
+ "precision_macro": 0.845639,
+ "recall_macro": 0.877914,
+ "f1_macro": 0.828749,
+ "f1_weighted": 0.989863,
+ "variant": "cnn_lstm",
+ "imbalance": "weights",
+ "seed": 42,
+ "cw_power": 0.5,
+ "val_f1_macro": 0.937079,
+ "params": 85907,
+ "epochs_run": 60,
+ "train_seconds": 2247.955437,
+ "latency_us_per_record_batch": 25.572847,
+ "latency_us_single_record": 25263.45323,
+ "model_kb": 1064.061523
+}

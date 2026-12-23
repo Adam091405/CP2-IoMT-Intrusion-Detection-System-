@@ -1,0 +1,20 @@
+{
+ "model": "hybrid-weights",
+ "task": 6,
+ "accuracy": 0.997348,
+ "precision_macro": 0.89592,
+ "recall_macro": 0.966114,
+ "f1_macro": 0.916447,
+ "f1_weighted": 0.99761,
+ "variant": "hybrid",
+ "imbalance": "weights",
+ "seed": 42,
+ "cw_power": 0.5,
+ "val_f1_macro": 0.971549,
+ "params": 141830,
+ "epochs_run": 60,
+ "train_seconds": 3581.02033,
+ "latency_us_per_record_batch": 35.367958,
+ "latency_us_single_record": 38408.65658,
+ "model_kb": 1729.995117
+}

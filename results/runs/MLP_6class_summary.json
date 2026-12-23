@@ -1,0 +1,12 @@
+{
+ "model": "MLP",
+ "task": 6,
+ "accuracy": 0.99667,
+ "precision_macro": 0.889437,
+ "recall_macro": 0.950862,
+ "f1_macro": 0.908776,
+ "f1_weighted": 0.996878,
+ "train_seconds": 422.973587,
+ "latency_us_per_record_batch": 14.337788,
+ "model_kb": 177.476562
+}

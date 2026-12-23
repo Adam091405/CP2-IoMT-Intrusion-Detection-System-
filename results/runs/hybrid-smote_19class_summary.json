@@ -1,0 +1,20 @@
+{
+ "model": "hybrid-smote",
+ "task": 19,
+ "accuracy": 0.990622,
+ "precision_macro": 0.850177,
+ "recall_macro": 0.880673,
+ "f1_macro": 0.838676,
+ "f1_weighted": 0.990008,
+ "variant": "hybrid",
+ "imbalance": "smote",
+ "seed": 42,
+ "cw_power": null,
+ "val_f1_macro": 0.942282,
+ "params": 143507,
+ "epochs_run": 42,
+ "train_seconds": 2977.520766,
+ "latency_us_per_record_batch": 28.317241,
+ "latency_us_single_record": 31146.5443,
+ "model_kb": 1749.648438
+}

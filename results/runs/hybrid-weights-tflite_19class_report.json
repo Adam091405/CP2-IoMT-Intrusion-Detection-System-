@@ -1,0 +1,129 @@
+{
+ "ARP_Spoofing": {
+  "precision": 0.7686480186480187,
+  "recall": 0.7563073394495413,
+  "f1-score": 0.7624277456647399,
+  "support": 1744.0
+ },
+ "Benign": {
+  "precision": 0.8020878642888212,
+  "recall": 0.922,
+  "f1-score": 0.8578739241684112,
+  "support": 2000.0
+ },
+ "DDoS-ICMP": {
+  "precision": 0.9994997498749375,
+  "recall": 0.999,
+  "f1-score": 0.9992498124531133,
+  "support": 2000.0
+ },
+ "DDoS-SYN": {
+  "precision": 0.99949924887331,
+  "recall": 0.998,
+  "f1-score": 0.9987490617963473,
+  "support": 2000.0
+ },
+ "DDoS-TCP": {
+  "precision": 0.9985014985014985,
+  "recall": 0.9995,
+  "f1-score": 0.999000499750125,
+  "support": 2000.0
+ },
+ "DDoS-UDP": {
+  "precision": 0.998,
+  "recall": 0.998,
+  "f1-score": 0.998,
+  "support": 2000.0
+ },
+ "DoS-ICMP": {
+  "precision": 0.9994994994994995,
+  "recall": 0.9985,
+  "f1-score": 0.9989994997498749,
+  "support": 2000.0
+ },
+ "DoS-SYN": {
+  "precision": 0.9995002498750625,
+  "recall": 1.0,
+  "f1-score": 0.9997500624843789,
+  "support": 2000.0
+ },
+ "DoS-TCP": {
+  "precision": 0.9970074812967581,
+  "recall": 0.9995,
+  "f1-score": 0.9982521847690387,
+  "support": 2000.0
+ },
+ "DoS-UDP": {
+  "precision": 0.998003992015968,
+  "recall": 1.0,
+  "f1-score": 0.999000999000999,
+  "support": 2000.0
+ },
+ "MQTT-DDoS-Connect_Flood": {
+  "precision": 1.0,
+  "recall": 0.9995,
+  "f1-score": 0.9997499374843711,
+  "support": 2000.0
+ },
+ "MQTT-DDoS-Publish_Flood": {
+  "precision": 0.9978540772532188,
+  "recall": 0.2325,
+  "f1-score": 0.3771289537712895,
+  "support": 2000.0
+ },
+ "MQTT-DoS-Connect_Flood": {
+  "precision": 0.9995002498750625,
+  "recall": 1.0,
+  "f1-score": 0.9997500624843789,
+  "support": 2000.0
+ },
+ "MQTT-DoS-Publish_Flood": {
+  "precision": 0.5668934240362812,
+  "recall": 1.0,
+  "f1-score": 0.723589001447178,
+  "support": 2000.0
+ },
+ "MQTT-Malformed_Data": {
+  "precision": 0.9600737100737101,
+  "recall": 0.8946765884373211,
+  "f1-score": 0.9262222222222222,
+  "support": 1747.0
+ },
+ "Recon-OS_Scan": {
+  "precision": 0.8624873609706775,
+  "recall": 0.853,
+  "f1-score": 0.85771744595274,
+  "support": 2000.0
+ },
+ "Recon-Ping_Sweep": {
+  "precision": 0.5277777777777778,
+  "recall": 0.9193548387096774,
+  "f1-score": 0.6705882352941176,
+  "support": 186.0
+ },
+ "Recon-Port_Scan": {
+  "precision": 0.9245007306380906,
+  "recall": 0.949,
+  "f1-score": 0.9365901801134962,
+  "support": 2000.0
+ },
+ "Recon-VulScan": {
+  "precision": 0.5708274894810659,
+  "recall": 0.39361702127659576,
+  "f1-score": 0.4659416141957642,
+  "support": 1034.0
+ },
+ "accuracy": 0.9033735703379332,
+ "macro avg": {
+  "precision": 0.8931664433147241,
+  "recall": 0.890129251993323,
+  "f1-score": 0.8720306022527676,
+  "support": 34711.0
+ },
+ "weighted avg": {
+  "precision": 0.9216629904298169,
+  "recall": 0.9033735703379332,
+  "f1-score": 0.8942727234120637,
+  "support": 34711.0
+ }
+}

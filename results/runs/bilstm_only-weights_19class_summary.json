@@ -1,0 +1,20 @@
+{
+ "model": "bilstm_only-weights",
+ "task": 19,
+ "accuracy": 0.985831,
+ "precision_macro": 0.811864,
+ "recall_macro": 0.828307,
+ "f1_macro": 0.788855,
+ "f1_weighted": 0.986377,
+ "variant": "bilstm_only",
+ "imbalance": "weights",
+ "seed": 42,
+ "cw_power": 0.5,
+ "val_f1_macro": 0.89234,
+ "params": 52755,
+ "epochs_run": 60,
+ "train_seconds": 3773.875337,
+ "latency_us_per_record_batch": 48.393945,
+ "latency_us_single_record": 118871.540875,
+ "model_kb": 661.84668
+}

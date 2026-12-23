@@ -1,0 +1,12 @@
+{
+ "model": "XGB",
+ "task": 6,
+ "accuracy": 0.997666,
+ "precision_macro": 0.899131,
+ "recall_macro": 0.973448,
+ "f1_macro": 0.920557,
+ "f1_weighted": 0.997926,
+ "train_seconds": 80.633614,
+ "latency_us_per_record_batch": 13.949499,
+ "model_kb": 8090.584961
+}

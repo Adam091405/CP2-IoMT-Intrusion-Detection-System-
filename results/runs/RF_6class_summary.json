@@ -1,0 +1,12 @@
+{
+ "model": "RF",
+ "task": 6,
+ "accuracy": 0.99742,
+ "precision_macro": 0.894534,
+ "recall_macro": 0.963963,
+ "f1_macro": 0.914521,
+ "f1_weighted": 0.997689,
+ "train_seconds": 59.214732,
+ "latency_us_per_record_batch": 5.071926,
+ "model_kb": 218543.118164
+}
